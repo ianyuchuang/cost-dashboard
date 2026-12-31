@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; connect-src https://script.google.com/macros/s/AKfycbw4k5T15Ezugf_5p6Z2a9IXdsII-VpC01hmPHJjL2539uKPBaqe4QEWk7S0bvjAdNuo/ https://script.googleusercontent.com https://accounts.google.com/gsi/; frame-src 'self' https://accounts.google.com/gsi/; img-src 'self' data: https://*.googleusercontent.com; base-uri 'none'; form-action 'none'">
+<title>成本控制儀表板</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="login" hidden>
+  <h1>成本控制儀表板</h1>
+  <p id="hint">請用 Google 帳號登入</p>
+  <div id="gbtn"></div>
+  <p id="msg" role="alert"></p>
+  <button id="retry" type="button" hidden>重新整理</button>
+</main>
+<p id="wait" role="status" hidden>資料載入中</p>
+<div id="app" hidden>
+  <header><span id="who"></span><button id="logout" type="button">登出</button></header>
+  <iframe id="view" title="成本控制儀表板" sandbox="allow-scripts"></iframe>
+</div>
+<noscript>請開啟瀏覽器的 JavaScript</noscript>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
