@@ -11,4 +11,4 @@ header{display:flex;justify-content:flex-end;align-items:center;gap:12px;padding
 button{font:inherit;min-height:36px;padding:4px 14px;border:1px solid #c9ccd1;border-radius:6px;background:#fff;color:#1a1a1a;cursor:pointer;white-space:nowrap}
 button:hover{background:#f4f5f7}button:focus-visible{outline:2px solid #2a78d6;outline-offset:2px}#retry{margin-top:16px}
 iframe{flex:1;width:100%;border:0;background:#f4f5f7}
-@media (prefers-color-scheme:dark){:root{color-scheme:dark}body,iframe{background:#101112;color:#efefef}#login,header{background:#191919;border-color:#303336}#hint,#wait,header{color:#a3a7ab}#msg{color:#ff8585}button{background:#191919;color:#efefef;border-color:#5d646b}button:hover{background:#303336}}
+:root{color-scheme:dark}body,iframe{background:#101112;color:#efefef}#login,header{background:#191919;border-color:#303336}#hint,#wait,header{color:#a3a7ab}#msg{color:#ff8585}button{background:#191919;color:#efefef;border-color:#5d646b}button:hover{background:#303336}
